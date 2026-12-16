@@ -1,0 +1,5 @@
+models/
+*.mp4
+debug/
+.venv/
+__pycache__/
