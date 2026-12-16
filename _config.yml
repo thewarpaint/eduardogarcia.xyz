@@ -4,6 +4,7 @@ exclude:
   - projects
   - README.md
   - scripts
+  - sismos-widget
   - twitter-bot
   - vendor
 url: "https://eduardogarcia.xyz"

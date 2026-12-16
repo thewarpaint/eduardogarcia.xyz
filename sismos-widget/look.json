@@ -1,0 +1,12 @@
+{"level": 3, "use": "personal",
+"core": "latest earthquake near Mexico City: magnitude, region, how long ago, distance; then the recent list",
+"asked": "",
+"theme": false,
+"build": "news",
+"things": ["seismogram trace", "epicenter rings", "magnitude badge", "alert speaker", "fault map pin", "Richter scale ruler"],
+"ideas": [
+ {"name": "Epicenter rings", "body": "concentric rings in deep red on a near-black ground, magnitude in the center", "holds": "ring count and size show magnitude, center text is the magnitude, side text region and time", "detail": "no map", "own": false, "ground": "#15171C #E5484D #F2F2F2 #8A8F98, dark twin #15171C", "type": "rounded", "rows": "magnitude badge, region, time ago", "fit": 4, "calm": false},
+ {"name": "Seismogram strip", "body": "pale paper strip with a dark trace whose spike height is the magnitude", "holds": "spike heights are the recent quakes' magnitudes, big number is the latest", "detail": "no grid", "own": false, "ground": "#F4F1EA #1C1C1C #C2412D, dark #1A1A1A", "type": "default", "rows": "time, magnitude, region", "fit": 3, "calm": false},
+ {"name": "Magnitude tags", "body": "each quake led by a square tag colored by strength, yellow to red", "holds": "tag holds magnitude, row holds region and distance", "detail": "no chart", "own": false, "ground": "#FFFFFF #111111 #D9480F #F59F00, dark #121212", "type": "rounded", "rows": "colored tag, region over distance and time", "fit": 5, "calm": false},
+ {"name": "Plain card", "body": "white card, ink, gray meta, one red for the magnitude", "holds": "big magnitude, region and relative time beneath", "detail": "no shapes", "own": false, "ground": "#FFFFFF #111111 #6B6B6B #D92D20, dark #161616", "type": "default", "rows": "magnitude, region, time", "fit": 4, "calm": true}
+]}

@@ -1,0 +1,6 @@
+# Checker output and cached API replies; only the widget source is kept
+*
+!.gitignore
+!widget.js
+!widget.json
+!look.json
