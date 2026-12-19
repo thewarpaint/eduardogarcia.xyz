@@ -1,1 +1,29 @@
-{"skill": "90c5cee9.ee4767cf", "harness": "1.1", "name": "Quakes Near CDMX", "prompt": "An iOS widget with the most recent earthquakes in Mexico City, from trusted sources (EMSC relaying SSN, USGS as backup): any magnitude within about 50 km, plus M4.5 or more within about 500 km.", "look": {"level": 3, "style": "Magnitude tags", "idea": "How strong, where and when the last quake was", "hero": "Magnitude of the latest quake, tags lead the rows", "archetype": "color-coded list", "palette": "deep blue, yellow tag", "type": "rounded"}, "hosts": ["www.seismicportal.eu", "earthquake.usgs.gov"], "location": false, "settings": [], "connector": null, "updates": [{"kind": "poll", "origin": "inferred", "minutes": 15}]}
+{
+ "skill": "48b56b1a.14653367",
+ "harness": "1.1",
+ "name": "Quakes in Mexico",
+ "prompt": "An iOS widget with the most recent earthquakes in Mexico, from trusted sources (EMSC relaying SSN, USGS as backup): only earthquakes at or above M5, anywhere in Mexico, with the distance from Mexico City.",
+ "look": {
+  "level": 3,
+  "style": "Magnitude tags",
+  "idea": "How strong, where and when the last quake was",
+  "hero": "Magnitude of the latest quake, tags lead the rows",
+  "archetype": "color-coded list",
+  "palette": "deep blue, yellow tag",
+  "type": "rounded"
+ },
+ "hosts": [
+  "www.seismicportal.eu",
+  "earthquake.usgs.gov"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 15
+  }
+ ]
+}
