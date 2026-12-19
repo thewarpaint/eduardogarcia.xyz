@@ -1,5 +1,5 @@
 {
- "skill": "48b56b1a.14653367",
+ "skill": "48b56b1a.5e6a334a",
  "harness": "1.1",
  "name": "Quakes in Mexico",
  "prompt": "An iOS widget with the most recent earthquakes in Mexico, from trusted sources (EMSC relaying SSN, USGS as backup): only earthquakes at or above M5, anywhere in Mexico, with the distance from Mexico City.",
@@ -9,7 +9,7 @@
   "idea": "How strong, where and when the last quake was",
   "hero": "Magnitude of the latest quake, tags lead the rows",
   "archetype": "color-coded list",
-  "palette": "deep blue, yellow tag",
+  "palette": "Mexican flag, dark: deep green, white, red tag",
   "type": "rounded"
  },
  "hosts": [

@@ -12,7 +12,7 @@ const system = ({ ground = { light: "#FFFFFF", dark: "#1F1F1F" }, well = { light
     round: (icon, label, action, args, o = {}) => Button({ action, args }, Icon(icon, { label, font: 17, color: gray, width: 32, height: 32, ...o })),
     chip: (value, font = 15, o = {}) => t(value, font, "bold", { color: ground, background: accent, cornerRadius: 10, height: 36, padding: { horizontal: 8 }, ...o }),
     root: { containerBackground: { linear: [ground, ground] }, tint: accent, color: ink, lineGap: 3, padding: 4, ...FULL } }; };
-const { ground, well, ink, accent, muted, t, second, round, chip, root } = system({ ground: { light: "#2046B4", dark: "#132D77" }, well: { light: "#173796", dark: "#0B1F5B" }, ink: { light: "#FFFFFF", dark: "#FFFFFF" }, gray: { light: "#FFFFFFC7", dark: "#FFFFFFB8" }, accent: { light: "#F6DA6F", dark: "#F6DA6F" }, muted: { light: "#FFFFFFBF", dark: "#FFFFFF9E" } });
+const { ground, well, ink, accent, muted, t, second, round, chip, root } = system({ ground: { light: "#0A3323", dark: "#0A3323" }, well: { light: "#11563A", dark: "#11563A" }, ink: { light: "#FFFFFF", dark: "#FFFFFF" }, gray: { light: "#FFFFFFC7", dark: "#FFFFFFC7" }, accent: { light: "#CE1126", dark: "#CE1126" }, muted: { light: "#FFFFFFBF", dark: "#FFFFFFBF" } });   // the Mexican flag, dark: deep green, white, red
 const LEFT = { textAlign: "leading", maxWidth: "infinity", frameAlign: "leading" };
 
 const NAMES = { "DISTRITO FEDERAL": "Mexico City", "CIUDAD DE MEXICO": "Mexico City", "ESTADO DE MEXICO": "State of Mexico" };
@@ -69,7 +69,7 @@ widget = {
     if (!top) return VStack(base, Icon("wave-sine", { font: tall ? 40 : 28, style: "bold", color: accent, label: "Seismic wave" }), Spacer(),
       t(ctx.loadError ? "No quake data now" : "Quakes in Mexico", f === "small" ? 17 : 20, "semibold", { lineLimit: 2, ...LEFT }), second(ctx.loadError ? "Retrying soon" : "Loading", 15, { padding: { top: 4 } }));
     // The motif: the magnitude on a tag. The latest quake has the solid one.
-    const tag = (q, o = {}) => chip(mag(q), 15, { color: q === top ? ground : ink, background: q === top ? accent : well, width: 56, padding: 0, monospacedDigit: true, ...o });
+    const tag = (q, o = {}) => chip(mag(q), 15, { color: ink, background: q === top ? accent : well, width: 56, padding: 0, monospacedDigit: true, ...o });
     const day = q => new Intl.DateTimeFormat(ctx.locale, { month: "short", day: "numeric", timeZone: ctx.timeZone }).format(new Date(q.at));
     const meta = q => ago(q.at, ctx.now, ctx.timeZone) + " · " + day(q);
     const again = round("arrow-clockwise", "Refresh", "refresh", {}, { frameAlign: "trailing" });
@@ -86,7 +86,7 @@ widget = {
     const detail = xl || wide;
     const lead = Link(top.url, VStack({ align: "leading", spacing: 2, maxWidth: "infinity" },
       second("Latest M5+ quake in Mexico", 15, LEFT),
-      HStack({ spacing: 16, height: 44 }, t(mag(top), 34, "bold", { color: accent, accentable: true, contentTransition: "numericText", fixedSize: true }),
+      HStack({ spacing: 16, height: 44 }, t(mag(top), 34, "bold", { color: ink, accentable: true, contentTransition: "numericText", fixedSize: true }),
         VStack({ align: "leading", spacing: 6, maxWidth: "infinity" }, t(top.place, 17, "semibold", { minScale: 0.8, ...LEFT }), second(ago(top.at, ctx.now, ctx.timeZone) + " · " + when(top, ctx), 15, { minScale: 0.8, ...LEFT }))),
       detail ? second(dist(top, ctx) + " from CDMX" + (isFinite(top.depth) ? " · " + dist({ km: Math.abs(top.depth) }, ctx) + " deep" : ""), 15, { color: muted, padding: { top: 4 }, ...LEFT }) : null));
     const leadH = 18 + 2 + 44 + (detail ? 24 : 0);
